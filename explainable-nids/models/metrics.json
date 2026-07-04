@@ -1,0 +1,38 @@
+{
+    "accuracy": 0.988,
+    "precision": 1.0,
+    "recall": 0.9782608695652174,
+    "f1": 0.989010989010989,
+    "confusion_matrix": [
+        [
+            224,
+            0
+        ],
+        [
+            6,
+            270
+        ]
+    ],
+    "category_metrics": {
+        "DoS": {
+            "count": 172,
+            "detected": 170,
+            "detection_rate": 0.9883720930232558
+        },
+        "Probe": {
+            "count": 80,
+            "detected": 78,
+            "detection_rate": 0.975
+        },
+        "R2L": {
+            "count": 19,
+            "detected": 17,
+            "detection_rate": 0.8947368421052632
+        },
+        "U2R": {
+            "count": 5,
+            "detected": 5,
+            "detection_rate": 1.0
+        }
+    }
+}
